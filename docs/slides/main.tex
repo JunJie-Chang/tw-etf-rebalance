@@ -55,7 +55,7 @@
 避險 & 放空等額大盤，回測以加權指數近似\\
 部位 & 每檔 $\min\,(\,C/N,\ 1\%\times ADV_{20}\,)$，其中 $C$ 為 1 億元，$N$ 為新增檔數\\
 成本 & 手續費 0.1425\%（買賣各一次）、證交稅 0.3\%、滑價單邊 0.10\%、避險單邊 0.02\%\\\midrule
-上線標準 & 平均淨報酬的 95\% 信賴區間下界大於零，且滑價提高到 0.25\% 時仍獲利\\\bottomrule
+評估標準 & 平均淨報酬的 95\% 信賴區間下界大於零，且滑價提高到 0.25\% 時仍獲利\\\bottomrule
 \end{tabular}
 \vspace{2mm}
 \fignote{$ADV_{20}$ 為公告日前 20 日平均成交金額。規則與標準均在計算報酬以前確定，沒有以資料調整參數，故未切分樣本內外；分期結果見附錄二。}
@@ -123,7 +123,7 @@ Sharpe ratio & 0.19\\
 \end{columns}
 \end{frame}
 
-\begin{frame}{上線決策：目前不投入資金}
+\begin{frame}{策略評估與後續改進}
 \s\centering\renewcommand{\arraystretch}{1.15}
 \begin{tabular}{@{}p{62mm}p{44mm}l@{}}
 \toprule
