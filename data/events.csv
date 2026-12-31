@@ -1,0 +1,293 @@
+﻿event_id,etf,stock_id,stock_name,side,announce_date,announce_after_close,effective_date,transition_days,last_forced_date,source_url_1,source_url_2,status,free_float,note
+0050_2015Q3,0050,1476,儒鴻,add,2015-09-04,,2015-09-21,,2015-09-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/14/tw,,single_source,0.75,
+0050_2015Q3,0050,2498,宏達電,del,2015-09-04,,2015-09-21,,2015-09-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/14/tw,,single_source,,
+0050_2016Q2,0050,2324,仁寶,add,2016-06-03,,2016-06-20,,2016-06-17,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/214/tw,,single_source,0.94,
+0050_2016Q2,0050,2227,裕日車,del,2016-06-03,,2016-06-20,,2016-06-17,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/214/tw,,single_source,,
+0050_2017Q2,0050,2633,台灣高鐵,add,2017-06-02,,2017-06-19,,2017-06-16,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/222/tw,,single_source,0.37,
+0050_2017Q2,0050,1476,儒鴻,del,2017-06-02,,2017-06-19,,2017-06-16,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/222/tw,,single_source,,
+0050_2018Q1,0050,5871,中租-KY,add,2018-03-02,,2018-03-19,,2018-03-16,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/235/tw,,single_source,0.91471,
+0050_2018Q1,0050,2207,和泰車,del,2018-03-02,,2018-03-19,,2018-03-16,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/235/tw,,single_source,,
+0050_2018Q2,0050,2492,華新科,add,2018-06-01,,2018-06-18,,2018-06-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/247/tw,,single_source,1.0,
+0050_2018Q2,0050,2324,仁寶,del,2018-06-01,,2018-06-18,,2018-06-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/247/tw,,single_source,,
+0050_2018Q4,0050,5876,上海商銀,add,2018-12-07,,2018-12-24,,2018-12-21,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/265/tw,,single_source,0.73060793053713,生效日前一交易日為 2018-12-22（補行交易日），L 依公告採 2018-12-21
+0050_2018Q4,0050,2492,華新科,del,2018-12-07,,2018-12-24,,2018-12-21,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/265/tw,,single_source,,生效日前一交易日為 2018-12-22（補行交易日），L 依公告採 2018-12-21
+0050_2019Q1,0050,2207,和泰車,add,2019-02-27,,2019-03-18,,2019-03-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/278/tw,,single_source,0.5837040450080601,
+0050_2019Q1,0050,2354,鴻準,del,2019-02-27,,2019-03-18,,2019-03-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/278/tw,,single_source,,
+0050_2019Q2,0050,9910,豐泰,add,2019-06-06,,2019-06-24,,2019-06-21,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/303/tw,,single_source,0.5,
+0050_2019Q2,0050,3481,群創,del,2019-06-06,,2019-06-24,,2019-06-21,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/303/tw,,single_source,,
+0050_2019Q3,0050,2888,新光金,add,2019-09-06,,2019-09-23,,2019-09-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/321/tw,,single_source,0.90980061205686,
+0050_2019Q3,0050,2409,友達,del,2019-09-06,,2019-09-23,,2019-09-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/321/tw,,single_source,,
+0050_2020Q2,0050,6669,緯穎,add,2020-06-05,,2020-06-22,,2020-06-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/389/tw,,single_source,0.47885958525051997,
+0050_2020Q2,0050,9904,寶成,del,2020-06-05,,2020-06-22,,2020-06-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/389/tw,,single_source,,
+0050_2020Q3,0050,2379,瑞昱,add,2020-09-04,,2020-09-21,,2020-09-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/414/tw,,single_source,0.9268000000000001,
+0050_2020Q3,0050,6415,矽力-KY,add,2020-09-04,,2020-09-21,,2020-09-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/414/tw,,single_source,0.66,
+0050_2020Q3,0050,2888,新光金,del,2020-09-04,,2020-09-21,,2020-09-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/414/tw,,single_source,,
+0050_2020Q3,0050,2823,中壽,del,2020-09-04,,2020-09-21,,2020-09-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/414/tw,,single_source,,
+0050_2020Q4,0050,3034,聯詠,add,2020-12-04,,2020-12-21,,2020-12-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/432/tw,,single_source,0.94,
+0050_2020Q4,0050,2301,光寶科,del,2020-12-04,,2020-12-21,,2020-12-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/432/tw,,single_source,,
+0050_2021Q1,0050,1590,亞德客-KY,add,2021-03-05,,2021-03-22,,2021-03-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/464/tw,,single_source,0.78,
+0050_2021Q1,0050,8046,南電,add,2021-03-05,,2021-03-22,,2021-03-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/464/tw,,single_source,0.3249,
+0050_2021Q1,0050,2883,開發金,del,2021-03-05,,2021-03-22,,2021-03-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/464/tw,,single_source,,
+0050_2021Q1,0050,2890,永豐金,del,2021-03-05,,2021-03-22,,2021-03-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/464/tw,,single_source,,
+0050_2021Q2,0050,2603,長榮,add,2021-06-04,,2021-06-21,,2021-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/489/tw,,single_source,0.4999,
+0050_2021Q2,0050,2615,萬海,add,2021-06-04,,2021-06-21,,2021-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/489/tw,,single_source,0.4999,
+0050_2021Q2,0050,2609,陽明,add,2021-06-04,,2021-06-21,,2021-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/489/tw,,single_source,0.475,
+0050_2021Q2,0050,2409,友達,add,2021-06-04,,2021-06-21,,2021-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/489/tw,,single_source,0.9139,
+0050_2021Q2,0050,2633,台灣高鐵,del,2021-06-04,,2021-06-21,,2021-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/489/tw,,single_source,,
+0050_2021Q2,0050,6669,緯穎,del,2021-06-04,,2021-06-21,,2021-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/489/tw,,single_source,,
+0050_2021Q2,0050,2105,正新,del,2021-06-04,,2021-06-21,,2021-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/489/tw,,single_source,,
+0050_2021Q2,0050,2474,可成,del,2021-06-04,,2021-06-21,,2021-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/489/tw,,single_source,,
+0050_2021Q3,0050,8454,富邦媒,add,2021-09-03,,2021-09-22,,2021-09-17,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/511/tw,,single_source,0.32,
+0050_2021Q3,0050,1102,亞泥,del,2021-09-03,,2021-09-22,,2021-09-17,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/511/tw,,single_source,,
+0050_2021Q4,0050,3037,欣興,add,2021-12-03,,2021-12-20,,2021-12-17,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/540/tw,,single_source,0.8523999999999999,
+0050_2021Q4,0050,1402,遠東新,del,2021-12-03,,2021-12-20,,2021-12-17,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/540/tw,,single_source,,
+0050_2022Q1,0050,2883,開發金,add,2022-03-04,,2022-03-21,,2022-03-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/569/tw,,single_source,0.9345765695821601,
+0050_2022Q1,0050,4938,和碩,del,2022-03-04,,2022-03-21,,2022-03-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/569/tw,,single_source,,
+0050_2022Q2,0050,6770,力積電,add,2022-06-02,,2022-06-20,,2022-06-17,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/604/tw,,single_source,0.7228459969606401,
+0050_2022Q2,0050,8454,富邦媒,del,2022-06-02,,2022-06-20,,2022-06-17,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/604/tw,,single_source,,
+0050_2022Q3,0050,2890,永豐金,add,2022-09-02,,2022-09-19,,2022-09-16,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/629/tw,,single_source,0.93,
+0050_2022Q3,0050,6770,力積電,del,2022-09-02,,2022-09-19,,2022-09-16,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/629/tw,,single_source,,
+0050_2022Q4,0050,1402,遠東新,add,2022-12-02,,2022-12-19,,2022-12-16,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/654/tw,,single_source,0.7325,
+0050_2022Q4,0050,2409,友達,del,2022-12-02,,2022-12-19,,2022-12-16,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/654/tw,,single_source,,
+00919_2022-12,00919,2303,聯電,add,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,2379,瑞昱,add,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,2404,漢唐,add,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,2449,京元電子,add,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,2615,萬海,add,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,2637,慧洋-KY,add,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,3231,緯創,add,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,9933,中鼎,add,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,1102,亞泥,del,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,1304,台聚,del,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,1802,台玻,del,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,2542,興富發,del,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,3260,威剛,del,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,3545,敦泰,del,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,6202,盛群,del,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2022-12,00919,6257,矽格,del,2022-12-16,,2022-12-19,1,2022-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/662/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+0050_2023Q1,0050,1605,華新,add,2023-03-03,,2023-03-20,,2023-03-17,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/683/tw,,single_source,0.9184,
+0050_2023Q1,0050,8046,南電,del,2023-03-03,,2023-03-20,,2023-03-17,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/683/tw,,single_source,,
+00919_2023-05,00919,2385,群光,add,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,3044,健鼎,add,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,3264,欣銓,add,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,3702,大聯大,add,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,4915,致伸,add,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,6239,力成,add,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,6278,台表科,add,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,6691,洋基工程,add,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,8046,南電,add,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,9802,鈺齊-KY,add,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,1303,南亞,del,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,2002,中鋼,del,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,2353,宏碁,del,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,2357,華碩,del,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,2376,技嘉,del,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,2458,義隆,del,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,2637,慧洋-KY,del,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,3036,文曄,del,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,8150,南茂,del,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-05,00919,9933,中鼎,del,2023-05-31,,2023-06-01,1,2023-06-01,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/720/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+0050_2023Q2,0050,4938,和碩,add,2023-06-02,,2023-06-19,,2023-06-16,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/719/tw,,single_source,0.7661060000000001,
+0050_2023Q2,0050,6415,矽力*-KY,del,2023-06-02,,2023-06-19,,2023-06-16,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/719/tw,,single_source,,
+0050_2023Q3,0050,2345,智邦,add,2023-09-01,,2023-09-18,,2023-09-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/764/tw,,single_source,0.9490999999999999,
+0050_2023Q3,0050,2301,光寶科,add,2023-09-01,,2023-09-18,,2023-09-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/764/tw,,single_source,0.9041,
+0050_2023Q3,0050,3231,緯創,add,2023-09-01,,2023-09-18,,2023-09-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/764/tw,,single_source,0.9834999999999999,
+0050_2023Q3,0050,6669,緯穎,add,2023-09-01,,2023-09-18,,2023-09-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/764/tw,,single_source,0.49579806007627,
+0050_2023Q3,0050,1402,遠東新,del,2023-09-01,,2023-09-18,,2023-09-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/764/tw,,single_source,,
+0050_2023Q3,0050,1605,華新,del,2023-09-01,,2023-09-18,,2023-09-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/764/tw,,single_source,,
+0050_2023Q3,0050,2615,萬海,del,2023-09-01,,2023-09-18,,2023-09-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/764/tw,,single_source,,
+0050_2023Q3,0050,2609,陽明,del,2023-09-01,,2023-09-18,,2023-09-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/764/tw,,single_source,,
+00919_2023-12,00919,1504,東元,add,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,1722,台肥,add,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,2211,長榮鋼,add,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,2886,兆豐金,add,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,2891,中信金,add,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,3005,神基,add,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,5483,中美晶,add,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,5904,寶雅,add,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,2352,佳世達,del,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,2382,廣達,del,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,2609,陽明,del,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,2615,萬海,del,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,3702,大聯大,del,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,4961,天鈺,del,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,8046,南電,del,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2023-12,00919,9802,鈺齊-KY,del,2023-12-18,,2023-12-19,1,2023-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/806/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+0050_2024Q1,0050,3661,世芯-KY,add,2024-03-01,,2024-03-18,,2024-03-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/834/tw,,single_source,0.9632636926126701,
+0050_2024Q1,0050,9910,豐泰,del,2024-03-01,,2024-03-18,,2024-03-15,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/834/tw,,single_source,,
+00919_2024-05,00919,2451,創見,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,2504,國產,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,2548,華固,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,2618,長榮航,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,2809,京城銀,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,2889,國票金,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,3014,聯陽,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,5347,世界,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,5508,永信建,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,5536,聖暉*,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,6005,群益證,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,8070,長華*,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,8112,至上,add,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,1504,東元,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,1722,台肥,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,2379,瑞昱,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,2385,群光,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,2449,京元電子,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,2886,兆豐金,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,3005,神基,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,3044,健鼎,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,3231,緯創,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,3293,鈊象,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,3592,瑞鼎,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,3711,日月光投控,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-05,00919,6147,頎邦,del,2024-05-31,,2024-06-03,8,2024-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/879/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+0050_2024Q2,0050,3017,奇鋐,add,2024-06-07,,2024-06-24,,2024-06-21,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/883/tw,,single_source,0.7425,
+0050_2024Q2,0050,2801,彰銀,del,2024-06-07,,2024-06-24,,2024-06-21,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/883/tw,,single_source,,
+0050_2024Q3,0050,6446,藥華藥,add,2024-09-06,,2024-09-23,,2024-09-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/918/tw,,single_source,0.66283085169894,
+0050_2024Q3,0050,2408,南亞科,del,2024-09-06,,2024-09-23,,2024-09-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/918/tw,,single_source,,
+0050_2024Q4,0050,2609,陽明,add,2024-12-06,,2024-12-23,,2024-12-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/961/tw,,single_source,0.4999,
+0050_2024Q4,0050,1590,亞德客-KY,del,2024-12-06,,2024-12-23,,2024-12-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/961/tw,,single_source,,
+00919_2024-12,00919,1442,名軒,add,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,2348,海悅,add,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,2393,億光,add,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,2606,裕民,add,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,2637,慧洋-KY,add,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,3592,瑞鼎,add,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,5522,遠雄,add,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,8299,群聯,add,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,2211,長榮鋼,del,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,2548,華固,del,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,3014,聯陽,del,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,3264,欣銓,del,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,5483,中美晶,del,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,5536,聖暉*,del,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,8016,矽創,del,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+00919_2024-12,00919,8070,長華*,del,2024-12-17,,2024-12-18,8,2024-12-27,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/969/tw,,single_source,,過渡期天數依新聞：https://udn.com/news/story/123006/7906196
+0050_2025Q1,0050,2615,萬海,add,2025-03-07,,2025-03-24,,2025-03-21,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1002/tw,,single_source,0.4999,
+0050_2025Q1,0050,1326,台化,del,2025-03-07,,2025-03-24,,2025-03-21,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1002/tw,,single_source,,
+00919_2025-06,00919,1477,聚陽,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2371,大同,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2385,群光,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2439,美律,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2458,義隆,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2474,可成,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2520,冠德,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2609,陽明,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2881,富邦金,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2882,國泰金,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,3211,順達,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,4763,材料-KY,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,6412,群電,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,6670,復盛應用,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,6757,台灣虎航,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,8070,長華*,add,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2348,海悅,del,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2454,聯發科,del,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2809,京城銀,del,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,2889,國票金,del,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,5904,寶雅,del,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+00919_2025-06,00919,6691,洋基工程,del,2025-06-03,,2025-06-04,8,2025-06-13,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1050/tw,https://udn.com/news/story/123006/8782409,verified,,新聞發布時間 2025-06-03T17:39:27
+0050_2025Q2,0050,2383,台光電,add,2025-06-06,,2025-06-23,,2025-06-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1055/tw,,single_source,0.88383,
+0050_2025Q2,0050,3037,欣興,del,2025-06-06,,2025-06-23,,2025-06-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1055/tw,,single_source,,
+0050_2025Q3,0050,6919,康霈*,add,2025-09-05,,2025-09-22,,2025-09-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1105/tw,,single_source,0.6402920000000001,
+0050_2025Q3,0050,2059,川湖,add,2025-09-05,,2025-09-22,,2025-09-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1105/tw,,single_source,0.593294,
+0050_2025Q3,0050,6446,藥華藥,del,2025-09-05,,2025-09-22,,2025-09-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1105/tw,,single_source,,
+0050_2025Q3,0050,1101,台泥,del,2025-09-05,,2025-09-22,,2025-09-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1105/tw,,single_source,,
+0050_2025Q4,0050,3665,貿聯-KY,add,2025-12-05,,2025-12-22,,2025-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1156/tw,https://finance.ettoday.net/news/3079256,verified,0.91176,新聞發布時間 2025-12-05T17:16:00
+0050_2025Q4,0050,2360,致茂,add,2025-12-05,,2025-12-22,,2025-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1156/tw,https://finance.ettoday.net/news/3079256,verified,0.867013,新聞發布時間 2025-12-05T17:16:00
+0050_2025Q4,0050,3653,健策,add,2025-12-05,,2025-12-22,,2025-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1156/tw,https://finance.ettoday.net/news/3079256,verified,0.579453,新聞發布時間 2025-12-05T17:16:00
+0050_2025Q4,0050,2408,南亞科,add,2025-12-05,,2025-12-22,,2025-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1156/tw,https://finance.ettoday.net/news/3079256,verified,0.361027,新聞發布時間 2025-12-05T17:16:00
+0050_2025Q4,0050,5871,中租-KY,del,2025-12-05,,2025-12-22,,2025-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1156/tw,https://finance.ettoday.net/news/3079256,verified,,新聞發布時間 2025-12-05T17:16:00
+0050_2025Q4,0050,4938,和碩,del,2025-12-05,,2025-12-22,,2025-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1156/tw,https://finance.ettoday.net/news/3079256,verified,,新聞發布時間 2025-12-05T17:16:00
+0050_2025Q4,0050,5876,上海商銀,del,2025-12-05,,2025-12-22,,2025-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1156/tw,https://finance.ettoday.net/news/3079256,verified,,新聞發布時間 2025-12-05T17:16:00
+0050_2025Q4,0050,2609,陽明,del,2025-12-05,,2025-12-22,,2025-12-19,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1156/tw,https://finance.ettoday.net/news/3079256,verified,,新聞發布時間 2025-12-05T17:16:00
+00919_2025-12,00919,1215,卜蜂,add,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,2027,大成鋼,add,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,2211,長榮鋼,add,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,2357,華碩,add,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,2887,台新新光金,add,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,3036,文曄,add,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,3702,大聯大,add,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,8422,可寧衛*,add,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,1442,名軒,del,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,2371,大同,del,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,2393,億光,del,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,2439,美律,del,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,2520,冠德,del,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,3592,瑞鼎,del,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,5508,永信建,del,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+00919_2025-12,00919,8299,群聯,del,2025-12-16,,2025-12-17,8,2025-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1160/tw,,single_source,,
+0050_2026Q1,0050,2368,金像電,add,2026-03-06,,2026-03-23,,2026-03-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1199/tw,,single_source,0.685754,
+0050_2026Q1,0050,7769,鴻勁,add,2026-03-06,,2026-03-23,,2026-03-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1199/tw,,single_source,0.315813,
+0050_2026Q1,0050,2449,京元電子,add,2026-03-06,,2026-03-23,,2026-03-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1199/tw,,single_source,0.9290930000000001,
+0050_2026Q1,0050,3037,欣興,add,2026-03-06,,2026-03-23,,2026-03-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1199/tw,,single_source,0.8500660000000001,
+0050_2026Q1,0050,2344,華邦電,add,2026-03-06,,2026-03-23,,2026-03-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1199/tw,,single_source,0.690676,
+0050_2026Q1,0050,3665,貿聯-KY,del,2026-03-06,,2026-03-23,,2026-03-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1199/tw,,single_source,,
+0050_2026Q1,0050,3034,聯詠,del,2026-03-06,,2026-03-23,,2026-03-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1199/tw,,single_source,,
+0050_2026Q1,0050,2912,統一超,del,2026-03-06,,2026-03-23,,2026-03-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1199/tw,,single_source,,
+0050_2026Q1,0050,2379,瑞昱,del,2026-03-06,,2026-03-23,,2026-03-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1199/tw,,single_source,,
+0050_2026Q1,0050,2615,萬海,del,2026-03-06,,2026-03-23,,2026-03-20,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1199/tw,,single_source,,
+00919_2026-06,00919,1210,大成,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,1319,東陽,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,1402,遠東新,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2105,正新,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2347,聯強,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2379,瑞昱,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2382,廣達,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2542,興富發,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2597,潤弘,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2855,統一證,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2883,凱基金,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,3293,鈊象,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,4938,和碩,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,5871,中租-KY,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,6890,來億-KY,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,8454,富邦媒,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,9910,豐泰,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,9941,裕融,add,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,1215,卜蜂,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2027,大成鋼,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2303,聯電,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2404,漢唐,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2451,創見,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,2609,陽明,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,3036,文曄,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,3211,順達,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,3702,大聯大,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,5347,世界,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,6005,群益證,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,6176,瑞儀,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,6239,力成,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,6278,台表科,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,6412,群電,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,6757,台灣虎航,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,8070,長華*,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+00919_2026-06,00919,8422,可寧衛*,del,2026-06-02,,2026-06-03,8,2026-06-12,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1260/tw,https://udn.com/news/story/123006/9541228,verified,,新聞發布時間 2026-06-02T17:18:00
+0050_2026Q2,0050,3665,貿聯-KY,add,2026-06-05,,2026-06-22,,2026-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1262/tw,,single_source,0.91176,
+0050_2026Q2,0050,3443,創意,add,2026-06-05,,2026-06-22,,2026-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1262/tw,,single_source,0.615676,
+0050_2026Q2,0050,8046,南電,add,2026-06-05,,2026-06-22,,2026-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1262/tw,,single_source,0.32819899999999996,
+0050_2026Q2,0050,4958,臻鼎-KY,add,2026-06-05,,2026-06-22,,2026-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1262/tw,,single_source,0.679941,
+0050_2026Q2,0050,6919,康霈*,del,2026-06-05,,2026-06-22,,2026-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1262/tw,,single_source,,
+0050_2026Q2,0050,2002,中鋼,del,2026-06-05,,2026-06-22,,2026-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1262/tw,,single_source,,
+0050_2026Q2,0050,1301,台塑,del,2026-06-05,,2026-06-22,,2026-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1262/tw,,single_source,,
+0050_2026Q2,0050,2207,和泰車,del,2026-06-05,,2026-06-22,,2026-06-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1262/tw,,single_source,,
+0050_2026Q3,0050,6446,藥華藥,add,2026-09-04,,2026-09-21,,2026-09-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1312/tw,https://money.udn.com/money/story/5607/9734823,verified,0.763986,新聞發布時間 2026-09-04T15:26:43
+0050_2026Q3,0050,3661,世芯-KY,del,2026-09-04,,2026-09-21,,2026-09-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1312/tw,https://money.udn.com/money/story/5607/9734823,verified,,新聞發布時間 2026-09-04T15:26:43
+0050_2026Q4,0050,1301,台塑,add,2026-12-04,,2026-12-21,,2026-12-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1361/tw,,single_source,0.6463890000000001,
+0050_2026Q4,0050,2449,京元電子,del,2026-12-04,,2026-12-21,,2026-12-18,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1361/tw,,single_source,,
+00919_2026-12,00919,2376,技嘉,add,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,2451,創見,add,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,2548,華固,add,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,2851,中再保,add,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,3036,文曄,add,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,3260,威剛,add,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,3702,大聯大,add,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,8926,台汽電,add,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,2211,長榮鋼,del,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,2379,瑞昱,del,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,2618,長榮航,del,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,2891,中信金,del,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,3293,鈊象,del,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,4763,材料*-KY,del,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,4915,致伸,del,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51
+00919_2026-12,00919,6890,來億-KY,del,2026-12-16,,2026-12-17,8,2026-12-29,https://backend.taiwanindex.com.tw/api/downloadFile/TechnicalNotices/1369/tw,https://money.udn.com/money/story/5618/9944190,verified,,新聞發布時間 2026-12-16T17:16:51

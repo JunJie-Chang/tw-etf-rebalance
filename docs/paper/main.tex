@@ -1,0 +1,363 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{fontspec,xeCJK,amsmath,booktabs,graphicx,caption,titlesec,fancyhdr,setspace,enumitem,float,longtable,array}
+\usepackage{unicode-math}
+\setmathfont{texgyretermes-math.otf}
+\setmainfont{times.ttf}[Path=/mnt/c/Windows/Fonts/,BoldFont=timesbd.ttf,ItalicFont=timesi.ttf]
+\setCJKmainfont{mingliu.ttc}[Path=/mnt/c/Windows/Fonts/,FontIndex=1,BoldFont=msjhbd.ttc]
+\xeCJKsetup{CJKmath=true}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\abstractname}{摘要}\renewcommand{\figurename}{圖}\renewcommand{\tablename}{表}
+\captionsetup{font=small,labelfont=bf,labelsep=quad}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.8em}{}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small ETF 換股的價格壓力還能交易嗎？}\fancyhead[R]{\small\thepage}
+\setlength{\headheight}{14pt}\renewcommand{\headrulewidth}{0.4pt}
+\onehalfspacing\setlength{\parindent}{2em}
+\graphicspath{{../../output/figures/}}
+\newcommand{\note}[1]{\par\vspace{2pt}{\footnotesize\setstretch{1.05}註：#1\par}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries ETF 換股的價格壓力還能交易嗎？\par}\vspace{6pt}
+{\large 來自 0050 與 00919 的證據\par}\vspace{14pt}
+{\large 張鈞傑\par}\vspace{4pt}{2026 年 12 月 30 日\par}
+\end{center}
+\begin{abstract}
+\noindent 被動式 ETF 換股時必須在指定期間買進新增股，可能把價格推離原本水準。本文檢驗這種價格壓力扣除成本後能否交易。樣本取自臺灣指數公司的官方公告：0050 於 2015 至 2026 年共 35 次換股，00919 自 2024 年改採八日調倉後共 6 次。交易規則與判定標準在計算報酬前即已固定：公告次日開盤買進新增股、放空等額大盤，並於強制買賣最後一日收盤出場。0050 策略平均每次淨賺 1.68\%，但 95\% 信賴區間為 $-1.53\%$ 至 4.94\%；00919 策略平均淨虧 0.94\%。兩者都不符合可交易標準。0050 新增股在公告後的累積異常報酬比配對股高 3.05 個百分點，統計上顯著，但此結果在配對較佳的子樣本中不顯著；公告前的漲幅則沒有高於配對股，而且幾乎都發生在審核資料截止日以前，較像選股規則的結果，而非搶先交易。排除同期也被其他指數換股的股票後，0050 策略的毛報酬接近零。整體而言，0050 有價格壓力的跡象，但不足以支持實際交易；00919 則沒有證據支持本策略。
+
+\vspace{6pt}\noindent\textbf{關鍵詞：}指數效果、價格壓力、ETF、成分股調整、事件研究
+\end{abstract}
+
+\section{緒論}
+被動式基金以追蹤指數為目標。指數更換成分股時，基金必須買進新增股、賣出刪除股，而這些交易與公司基本面無關。如果市場無法立即吸收這些買賣，價格就會暫時偏離，並在交易結束後回復。這項成本由 ETF 持有人承擔，因為基金以被推高的價格買進，以被壓低的價格賣出。
+
+臺灣的 ETF 市場適合檢驗這個機制，因為兩檔大型 ETF 的換股時程差異很大。0050 追蹤臺灣50指數，公告到生效約兩週，市場有時間準備。00919 追蹤特選臺灣上市上櫃精選高息指數，公告當日收盤後即生效，自 2024 年 5 月起分八個交易日調整。
+
+本文回答兩個問題：第一，換股造成的價格壓力在扣除成本後能否交易？第二，市場能提前準備的時間是否影響剩餘利潤？據此提出四項假說：
+\begin{itemize}[itemsep=0pt,topsep=2pt]
+\item \textbf{H1}：0050 新增股在公告後到生效前有正的異常報酬。
+\item \textbf{H2}：00919 新增股在過渡期內有正的異常報酬。
+\item \textbf{H3}：可交易區間的報酬，00919 大於 0050。
+\item \textbf{H4}：強制買賣結束後，價格部分反轉。
+\end{itemize}
+
+本文的重點不在找出獲利最高的規則，而在於以事先固定的規則得到可信的答案。參數、成本與判定標準都在計算報酬前確定；之後的所有補充決定，都記錄是在看到結果之前或之後做出。
+
+\section{文獻回顧}
+Shleifer (1986) 發現股票納入 S\&P 500 後價格上漲，並解釋為股票需求曲線向下傾斜。Harris and Gurel (1986) 則主張這是暫時的價格壓力，之後會反轉。Petajisto (2011) 指出，指數效果是指數型基金持有人的隱藏成本。Greenwood and Sammon (2022) 發現美國的指數效果已大幅縮小，S\&P 500 新增股的平均效果從 1990 年代的 7.6\% 降到近十年的 0.8\%。
+
+在臺灣，Hung and Shiu (2016) 發現 MSCI 臺灣指數的新增股有顯著正異常報酬，刪除股則相反。紀嘉瑜（2007）發現臺灣50指數的新增股與刪除股，在宣告次日與生效前一日有顯著異常報酬。邱怡禎（2022）同樣發現臺灣50指數的新增股在調整前上漲、調整後反轉。陳興穎（2023）以市值百億元以上的臺股 ETF 為樣本，發現納入股在審核基準日到宣告日的績效，優於宣告日到生效日，顯示市場會提前反應。
+
+本文與上述研究有三點不同：以可執行的進出場價格與完整成本衡量報酬；以事件而非股票作為獨立樣本；並以配對股票檢驗結果是否只是動能。
+
+\section{換股基本規則}\label{s:rules}
+本節依兩檔指數的官方編製規則整理：臺灣50指數為基本規則 v5.1（2025 年 8 月），臺灣精選高息指數為 V1.2.0。兩者都是現行版本，樣本早期的規則可能不同，本文未取得歷次修訂版逐一比對。
+
+\begin{table}[H]\centering\small\caption{兩檔指數的換股規則}\label{t:rules}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{6.3cm}>{\raggedright\arraybackslash}p{6.6cm}@{}}
+\toprule
+ & \textbf{0050（臺灣50指數）} & \textbf{00919（臺灣精選高息指數）}\\\midrule
+選股依據 & 總市值排名 & 股利率排名；12 月用預估股利率\\
+母體 & 上市股票，須通過公眾流通量與流動性檢驗 & 上市櫃市值前 300 大，日均成交額高於 8,000 萬元（既有成分股 6,000 萬元），近四季 ROE 為正\\
+成分股檔數 & 50 & 40（2025 年 6 月審核前為 30）\\
+審核頻率 & 每年 3、6、9、12 月 & 成分股：每年 5、12 月；權重：每年 3、9 月\\
+資料截止日 & 生效日四週前的週一 & 5 月第 10 個交易日、11 月最後一個交易日\\
+納入門檻 & 升至第 40 名以上 & 前 20 名\\
+刪除門檻 & 降至第 61 名以下 & 第 61 名以後\\
+檔數平衡 & 納入與刪除檔數必須相等，不足時依排名遞補 & 第 21 至 60 名以既有成分股優先；12 月最多替換 8 檔\\
+加權方式 & 公眾流通市值 & 股利率，再依流動量調整；單檔上限 15\%\\
+公告 & 審核月第一個星期五收盤後 & 生效日前一個交易日\\
+生效 & 審核月第三個星期五收盤後，一次完成 & 公告次日起，分 8 個交易日調整權重\\\bottomrule
+\end{tabular}
+\note{資料來源：富時羅素《富時臺灣證券交易所臺灣指數系列基本規則》v5.1 第 4、6 節；臺灣指數公司《特選臺灣上市上櫃精選高息指數》V1.2.0 第參、伍節。公告時點與 30 檔的紀錄取自歷次審核公告。}\end{table}
+
+這些規則對後續分析有四項影響。
+
+\textbf{第一，0050 的新增股必然是近期的贏家。}股票要從 40 名以外升到前 40 名，市值通常得先大幅上升。因此新增股在公告前上漲，有一部分是選股規則造成的，不能直接視為市場搶先買進。
+
+\textbf{第二，名單在公告前就能推估。}0050 的資料截止日比公告早約 9 個交易日，總市值又是公開資訊。00919 也有明確的資料截止日，但股利率與 ROE 較難即時掌握。
+
+\textbf{第三，緩衝區會降低換股頻率。}排名在第 41 至 60 名之間的股票，原則上維持現狀，所以 0050 有 13 季沒有換股。
+
+\textbf{第四，00919 的被動買賣可能比本文的設定早一天結束。}規則以過渡期「各前一交易日收盤」的資料調整權重，過渡期為 $A+1$ 至 $A+8$，對應的交易日便是 $A$ 至 $A+7$ 的收盤。本文事先設定的出場日則是 $A+8$。第 \ref{s:edavol} 節的成交量也支持前者，影響見第 \ref{s:sens} 節。
+
+\section{資料與樣本}
+\subsection{換股事件}
+事件取自臺灣指數公司的「技術通知」。0050 的 48 次季度審核公告全數取得，其中 35 次有換股，新增與刪除各 54 檔次。00919 共有 14 次審核公告，其中 9 次為成分股審核，全部有換股，新增 97、刪除 87 檔次；另外 5 次是 3、9 月的權重審核，依規則不更換成分股。臨時增刪不納入樣本。
+
+00919 的調倉方式在樣本期間改變：2024 年 5 月 13 日起，由一日調倉改為八日調倉。兩者持有期不同，因此主結果只用八日調倉的 6 次事件，一日調倉的 3 次單獨列出。指數公司的公告自 2025 年 6 月起才明列八個交易日，2024 年的兩次事件是依新聞報導判定。
+
+\subsection{0050 逐事件簡介}
+表 \ref{t:ev50} 列出 0050 的全部 35 次換股。多數事件規模很小：27 次只換 1 檔，換 4 檔以上的只有 5 次（2021Q2、2023Q3、2025Q4、2026Q1、2026Q2）。這 5 次合計占 54 檔次新增股中的 21 檔次。
+
+各時期的特徵如下：
+\begin{itemize}[itemsep=1pt,topsep=2pt]
+\item \textbf{2015 至 2020 年}：12 次，除 2020Q3 換 2 檔外，每次只換 1 檔，產業分散。華新科在 2018Q2 納入前 60 日上漲 297\%，兩季後即遭刪除。
+\item \textbf{2021 年}：航運股大漲。2021Q2 同時納入長榮、萬海與陽明，加上友達，4 檔的 60 日平均漲幅為 195\%。
+\item \textbf{2022 至 2023 年}：多為 1 檔替換。力積電在 2022Q2 納入，下一季即刪除。2023Q3 一次納入智邦、光寶科、緯創與緯穎，同時刪除 2021Q2 納入的萬海與陽明。
+\item \textbf{2024 至 2026 年}：每次換股檔數增加，新增股以半導體與其他電子股為主。貿聯-KY 於 2025Q4 納入、2026Q1 刪除、2026Q2 再納入，連續三季都有異動。
+\end{itemize}
+
+{\footnotesize\setstretch{1.05}\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{@{}l l l >{\raggedright\arraybackslash}p{4.9cm} >{\raggedright\arraybackslash}p{4.9cm} r r@{}}
+\caption{0050 逐次換股事件}\label{t:ev50}\\
+\toprule
+季別 & 公告日 $A$ & $L$ & 新增 & 刪除 & \multicolumn{2}{c}{Ret60（\%）}\\\cmidrule(l){6-7}
+ & & & & & 新增 & 刪除\\\midrule\endfirsthead
+\multicolumn{7}{@{}l}{表 \ref{t:ev50}（續）}\\\toprule
+季別 & 公告日 $A$ & $L$ & 新增 & 刪除 & 新增 & 刪除\\\midrule\endhead
+\bottomrule\endfoot
+\input{t_ev0050}
+\end{longtable}}
+\vspace{-8pt}\note{Ret60 為公告日前 60 個交易日的還原報酬，同一事件取平均。未列出的 13 季沒有換股。}
+
+\subsection{00919 逐事件簡介}
+表 \ref{t:ev919} 列出 00919 的 9 次換股。與 0050 相比，00919 每次換股檔數多，最少 8 檔，2026-06 達 18 檔。
+
+\begin{itemize}[itemsep=1pt,topsep=2pt]
+\item \textbf{一日調倉（2022-12 至 2023-12）}：3 次，分別替換 8、10、8 檔。
+\item \textbf{2024-05}：八日調倉後的第一次事件，替換 13 檔，接近當時 30 檔成分股的一半。
+\item \textbf{2025-06}：成分股由 30 檔擴為 40 檔，因此新增 16 檔、只刪除 6 檔，是唯一增刪不相等的事件。
+\item \textbf{12 月審核}：2022 至 2026 年的五次都恰好替換 8 檔，與「12 月最多替換 8 檔」的規則相符，顯示這項上限經常發揮作用。
+\item \textbf{反覆進出}：股利率隨股價與獲利變動，同一檔股票常來回進出，例如大聯大在 2023-05、2025-12 與 2026-12 三度納入。
+\end{itemize}
+
+{\footnotesize\setstretch{1.05}\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{@{}l l l >{\raggedright\arraybackslash}p{4.8cm} >{\raggedright\arraybackslash}p{4.8cm} r r@{}}
+\caption{00919 逐次換股事件}\label{t:ev919}\\
+\toprule
+審核 & 公告日 $A$ & $L$ & 新增 & 刪除 & \multicolumn{2}{c}{Ret60（\%）}\\\cmidrule(l){6-7}
+ & & & & & 新增 & 刪除\\\midrule\endfirsthead
+\multicolumn{7}{@{}l}{表 \ref{t:ev919}（續）}\\\toprule
+審核 & 公告日 $A$ & $L$ & 新增 & 刪除 & 新增 & 刪除\\\midrule\endhead
+\bottomrule\endfoot
+\input{t_ev00919}
+\end{longtable}}
+\vspace{-8pt}\note{$^{\dagger}$ 一日調倉，不列入主結果。$L$ 為本文設定的最後買賣日。}
+
+\subsection{價格與其他資料}
+個股日價、除權息與減資資料取自 FinMind，漲跌停價、發行股數與大盤指數取自證交所與櫃買中心，2026 年 9 月以前的報酬指數取自 TEJ。還原報酬由本文自行計算，並與 TEJ 還原價逐日比對：41 萬筆日報酬中，差異超過 0.1 個百分點者約占 0.03\%；落在樣本事件視窗內且差異超過 1 個百分點者只有 1 筆，且不在任何持有期內。三筆隨機抽出的交易另以證交所行情獨立重算，結果一致。
+
+\section{探索式資料分析}\label{s:eda}
+本節在進行統計檢定之前，先檢視資料品質、樣本特徵、成交量、報酬分配與事件間的相依性。
+
+\subsection{資料品質}
+表 \ref{t:quality} 彙整資料檢查結果。292 檔次的價量資料全數取得，缺漏與異常都很少，也都已個別處理。
+
+\begin{table}[H]\centering\small\caption{資料品質檢查}\label{t:quality}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{5cm}>{\raggedright\arraybackslash}p{5.4cm}@{}}
+\toprule
+檢查項目 & 結果 & 處理方式\\\midrule
+事件股價量涵蓋率 & 292／292 檔次 & 無缺漏\\
+無成交日（$A-59$ 至 $L$） & 9 檔次、共 26 個股票日 & 多為減資或面額變更停牌，成交額記為 0\\
+自算還原報酬對照 TEJ & 413,643 筆中，139 筆差異超過 0.1 個百分點 & 逐筆檢查落在事件視窗內者，僅 1 筆且不在持有期\\
+漲跌停價對照官方 & 17,112 筆中，17 筆不符 & 一律採官方價格\\
+進場日無法成交 & 0／151 筆 & 無須放棄交易\\
+出場日無法成交 & 5／151 筆 & 順延至可成交日\\
+事後資料未走完 & 2026 年 12 月的 2 次事件 & 不計入 POST\\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{樣本特徵}
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{E1_features.pdf}\caption{事件股在公告日的特徵}\label{f:e1}\end{figure}
+\begin{table}[H]\centering\footnotesize\caption{事件股特徵：中位數與四分位距}\label{t:eda}\setlength{\tabcolsep}{4pt}\input{t_eda}
+\note{方括號為第 25 與第 75 百分位數。全部以公告日（含）以前的資料計算。}\end{table}
+
+圖 \ref{f:e1} 與表 \ref{t:eda} 顯示三個重點。
+
+\textbf{0050 的新增股與刪除股差異很大。}新增股前 60 日報酬的中位數為 36.7\%，刪除股為 $-4.9\%$；新增股的日均成交額也約為刪除股的 9 倍。這與市值排名的選股規則一致，也表示不能只把新增股和大盤比較，必須另找動能相近的股票作為對照。
+
+\textbf{00919 的股票較小、流動性較低。}八日調倉新增股的市值中位數為 628 億元，0050 則為 2,686 億元；日均成交額中位數為 5.3 億元與 51.1 億元。同樣規模的資金，在 00919 會更快碰到流動性限制。
+
+\textbf{0050 樣本有極端值。}華新科、陽明、萬海與長榮等股票在公告前 60 日上漲超過 200\%，很難找到條件相同的對照股。
+
+產業方面，0050 的 54 檔次新增股中，半導體與其他電子合計 32 檔次，航運 6 檔次。00919 八日調倉的 71 檔次則較分散，半導體與其他電子 28 檔次，金融保險 9 檔次。
+
+\subsection{成交量：被動買賣發生在哪幾天}\label{s:edavol}
+\begin{figure}[H]\centering\includegraphics[width=0.95\textwidth]{E2_volume.pdf}\caption{事件前後的異常成交額}\label{f:e2}
+\note{0050 由 $A$ 到 $L$ 為 9 至 11 個交易日，圖中以中位數 10 日標示 $A$。}\end{figure}
+
+成交量可以直接檢查被動買賣的時點（圖 \ref{f:e2}）。0050 的成交額在 $L$ 當天突然放大，新增股為平時的 2.6 倍，刪除股為 3.0 倍，前後各日則接近正常水準。這支持本文對 0050 的 $L$ 設定，也顯示被動買賣集中在生效前的最後一天。
+
+00919 的成交額則從公告日 $A$ 就放大，持續到 $A+7$，新增股約為平時的 2.3 至 3.0 倍；到 $A+8$ 降為約 1.6 倍。這與第 \ref{s:rules} 節的規則一致，表示本文設定的 $L=A+8$ 可能晚了一天。這也表示公告日收盤已有部分買盤完成，$A+1$ 開盤才進場的策略無法參與。
+
+\subsection{報酬分配}
+\begin{figure}[H]\centering\includegraphics[width=0.9\textwidth]{E3_returns.pdf}\caption{0050 新增股日異常報酬的分配}\label{f:e3}\end{figure}
+\begin{table}[H]\centering\footnotesize\caption{新增股異常報酬的敘述統計（報酬單位為 \%）}\label{t:mom}\setlength{\tabcolsep}{4pt}\input{t_moments}
+\note{日異常報酬的窗口為 $A-19$ 至 $L+20$。峰態以常態分配為 3。}\end{table}
+
+日異常報酬呈尖峰厚尾，0050 與 00919 的峰態分別為 4.2 與 5.6，Jarque--Bera 檢定都拒絕常態（圖 \ref{f:e3}）。分配兩端在正負 10\% 附近中斷，反映漲跌幅限制。以事件平均後，0050 的 HOLD 標準差仍有 9.1\%，是平均值 2.9\% 的三倍以上。在這樣的波動下，35 次事件只能偵測到相當大的效果。因此本文採用 bootstrap，而不依賴常態假設。
+
+\subsection{公告前漲幅的時點}
+0050 新增股在公告前 20 日的累積異常報酬為 5.84\%。以審核資料截止日切開後，截止日以前為 5.49\%（95\% 區間 2.89\% 至 8.29\%），截止日之後到公告日只有 0.35\%（$-2.80\%$ 至 3.53\%）。
+
+這個差異很重要。如果投資人依排名推估名單並搶先買進，漲幅應出現在截止日之後；實際上幾乎全部發生在之前，也就是決定市值排名的期間。這與選股規則造成的結果相符，而不像搶先交易。
+
+\subsection{事件間與事件內的相依性}
+\begin{figure}[H]\centering\includegraphics[width=0.88\textwidth]{E4_events.pdf}\caption{個股 HOLD 累積異常報酬，依事件排列}\label{f:e4}\end{figure}
+
+圖 \ref{f:e4} 檢視同一事件的股票是否同漲同跌。00919 八日調倉的組內相關為 0.51（$p<0.001$），71 檔次股票遠少於 71 個獨立觀察值，若以股票為單位檢定，會嚴重高估顯著性。0050 的組內相關不顯著，但多數事件只有 1 檔股票，檢定力很低。
+
+兩個樣本彼此也不獨立：00919 的 6 次八日調倉，持有期全部與 0050 的某次事件重疊。因此 H3 的比較只能視為描述性結果。
+
+\subsection{對後續分析的意義}
+\begin{enumerate}[itemsep=1pt,topsep=2pt]
+\item 以事件為獨立單位，先在事件內平均，再以事件重抽。
+\item 報酬厚尾且樣本少，因此採用 bootstrap，並另外報告排除影響最大事件的結果。
+\item 0050 新增股的事前動能很強，必須以配對股做安慰劑檢驗。
+\item 00919 的出場日有一天的疑義，須一併檢視 $L-1$ 出場的結果。
+\end{enumerate}
+第 1 至 3 項方法在計算報酬前即已確定，本節的結果支持這些選擇。第 4 項是看到主要結果後才發現的。
+
+\section{研究方法}
+\subsection{事件時間與異常報酬}
+$A$ 為公告日，$L$ 為強制買賣的最後一個交易日。0050 的 $L$ 為生效前最後一個收盤日，00919 八日調倉的 $L$ 為 $A+8$。三個窗口為 PRE $=[A-19,A]$、HOLD $=[A+1,L]$ 與 POST $=[L+1,L+20]$。異常報酬以發行量加權股價報酬指數為基準：
+\begin{equation}
+AR_{it}=R_{it}-R_{mt},\qquad CAR_i(t_1,t_2)=\sum_{t=t_1}^{t_2}AR_{it}.
+\end{equation}
+先對同一事件的股票等權平均，再對各事件等權平均。信賴區間以事件為單位重抽 10,000 次取得。
+
+\subsection{交易策略與成本}
+S1（0050）與 S2（00919）規則相同：$A+1$ 開盤買進所有新增股，$L$ 收盤賣出，並放空等額大盤。每次事件的資金上限為 1 億元，單檔不超過 20 日平均成交金額的 1\%。開盤漲停視為買不到；收盤跌停或停牌則順延出場。手續費買賣各 0.1425\%，證交稅 0.3\%，滑價單邊 0.10\%，避險成本單邊 0.02\%。
+
+\subsection{安慰劑檢驗}
+每檔新增股配對 3 檔同期未換股的股票：先選市值與成交金額最接近的 30 檔，再取前 60 日報酬（Ret60）最接近的 3 檔。配對只使用公告日以前的資料。候選名單依當日全市場行情建立，包含後來下市的股票。
+
+\subsection{判定標準}
+判定標準在計算報酬前即已固定。平均淨報酬為正、95\% 區間下界大於零，且滑價 0.25\% 時仍為正，才稱為「可交易」。毛報酬為正但不符上述條件，稱為「有跡象但不可交易」。毛報酬不為正，或與安慰劑組表現相近，則為「沒有證據支持」。00919 事件少於 10 次，結論一律視為初步證據。
+
+\section{實證結果}
+\subsection{異常報酬}
+\begin{figure}[H]\centering\includegraphics[width=0.86\textwidth]{F1_car.pdf}\caption{新增股的事件時間累積異常報酬}\label{f:car}\end{figure}
+
+圖 \ref{f:car} 與表 \ref{t:car} 顯示，0050 新增股的漲幅大多出現在公告以前：PRE 平均為 5.84\%，HOLD 為 2.86\%。HOLD 的 95\% 區間為 $-0.10\%$ 至 5.79\%，略微包含零，因此 H1 方向相符但未達顯著。00919 新增股的 HOLD 只有 0.59\%，區間很寬，不支持 H2。
+
+強制買賣結束後，00919 新增股平均下跌 4.18\%，五次事件全部為負，符合 H4，但只有五次事件。0050 新增股平均下跌 2.30\%，未達顯著。
+
+\begin{table}[H]\centering\small\caption{各窗口的平均累積異常報酬（\%）}\label{t:car}\input{t_car}
+\note{方括號為事件 bootstrap 95\% 信賴區間。公告跳空為 $A$ 收盤到 $A+1$ 開盤減去大盤同期報酬，包含在 HOLD 中，但策略賺不到。一日調倉只有 3 次事件，區間僅供參考。}\end{table}
+
+\subsection{策略績效}
+\begin{table}[H]\centering\small\caption{策略績效（\%，事件數與交易數除外）}\label{t:strategy}\input{t_strategy}
+\note{淨報酬以實際投入金額為分母。未註明「單筆」者皆以事件為單位。所有交易均可於進場日成交，另有 5 筆因跌停或減資停牌而順延出場。}\end{table}
+
+表 \ref{t:strategy} 顯示，S1 平均毛報酬為 2.52\%，扣除成本後為 1.68\%，但區間包含零。依事先固定的標準，S1 屬於「有跡象但不可交易」。S2 的平均毛報酬為 $-0.10\%$，屬於「沒有證據支持」。H3 預期 00919 較高，實際上低 2.62 個百分點，區間為 $-8.75\%$ 至 3.55\%，因此也不支持 H3。
+
+\begin{figure}[H]\centering\includegraphics[width=0.88\textwidth]{F2_cost.pdf}\caption{從毛報酬到淨報酬}\label{f:cost}\end{figure}
+
+圖 \ref{f:cost} 顯示來回成本約 0.84\%。成本會侵蝕獲利，但不是 S1 不可交易的主因；即使滑價為零，區間仍包含零。真正的問題是事件之間的差異很大。如圖 \ref{f:events} 所示，S1 的單次淨報酬介於 $-25.5\%$ 與 28.0\% 之間。
+
+\begin{figure}[H]\centering\includegraphics[width=0.88\textwidth]{F3_events.pdf}\caption{逐事件淨報酬}\label{f:events}\end{figure}
+
+獲利也很集中。S1 累積淨利為 1,903 萬元，其中 2021Q2、2026Q1 與 2026Q2 三次合計約 5,200 萬元，其餘事件合計為虧損。逐事件計算的最大回撤為 3,289 萬元，大於累積淨利（圖 \ref{f:pnl}）。
+
+\begin{figure}[H]\centering\includegraphics[width=0.84\textwidth]{F6_pnl.pdf}\caption{累積淨損益}\label{f:pnl}\end{figure}
+
+\subsection{風險調整後績效}
+表 \ref{t:perf} 以每日市值計算帳戶績效，分母為 1 億元的固定額度。S1 的年化報酬為 1.7\%，年化波動為 9.4\%，Sharpe ratio 為 0.19；最大回撤為額度的 33.1\%，低點在 2025 年 12 月 19 日。策略平均每年約有 3 次事件，全期只有 12.5\% 的交易日持有部位，多數時間資金閒置。若把有限的樣本長度考慮進來，Sharpe ratio 的標準誤約為 0.3，無法與零區別。
+\begin{table}[H]\centering\small\caption{帳戶層級績效}\label{t:perf}
+\begin{tabular}{lcccc}
+\toprule
+ & S1 全期 & S1 2015--2020 & S1 2021--2026 & S2（八日）\\\midrule
+年化報酬（\%） & 1.74 & 0.49 & 2.87 & $-$2.26\\
+年化波動（\%） & 9.37 & 3.54 & 12.47 & 5.98\\
+Sharpe ratio & 0.19 & 0.14 & 0.23 & $-$0.38\\
+最大回撤（\%） & 33.14 & 5.73 & 33.14 & 14.19\\
+年週轉率（買加賣，倍） & 2.53 & 0.62 & 4.25 & 3.05\\
+持有部位的天數（\%） & 12.5 & 9.1 & 15.6 & 9.1\\\bottomrule
+\end{tabular}
+\note{額度 1 億元，不複利，閒置現金不計息。以 252 日年化。部位已避險，因此 Sharpe ratio 未再扣除無風險利率。期間由第一次進場日算至最後一次出場日。}\end{table}
+
+\subsection{效果是否衰退}
+S1 在 2015 至 2020 年的平均淨報酬為 1.61\%（12 次），2021 至 2026 年為 1.71\%（23 次），兩段的區間都包含零。以 HOLD 的 CAR 衡量，前段為 3.60\%，區間為 0.85\% 至 6.31\%；後段為 2.48\%，區間為 $-1.87\%$ 至 6.67\%。後段由顯著轉為不顯著，與效果衰退一致；但後段的點估計仍為正，且波動較大，證據並不強。
+
+\section{穩健性檢定}
+\subsection{安慰劑檢驗}
+\begin{figure}[H]\centering\includegraphics[width=0.88\textwidth]{F4_placebo.pdf}\caption{新增股與配對股的累積異常報酬}\label{f:placebo}\end{figure}
+\begin{table}[H]\centering\small\caption{安慰劑檢驗（\%）}\label{t:placebo}\input{t_placebo}
+\note{可交易報酬為 $A+1$ 開盤到 $L$ 收盤，未扣大盤與成本。「配對良好」指 Ret60 相差小於 10 個百分點的新增股，是看到主要結果後才加入的探索性分析，不用於判定。}\end{table}
+
+安慰劑檢驗改變了對公告前漲幅的解讀。0050 新增股在 PRE 上漲 5.84\%，但配對股也上漲 7.30\%，新增股並沒有漲得更多；在配對良好的子樣本中，新增股甚至落後 4.96 個百分點。因此，公告前的漲幅\textbf{不能}視為市場搶先買進的證據，也可能只是強勢股的動能，因為股票通常要先大漲，市值才足以納入指數。第 \ref{s:eda} 節也顯示，漲幅幾乎都出現在審核資料截止日以前。
+
+公告後的情況不同。0050 新增股的 HOLD 比配對股高 3.05 個百分點，區間為 0.23\% 至 6.10\%，不包含零，與價格壓力一致。不過這項證據有兩個弱點。第一，若改用可交易報酬，差異為 2.72 個百分點，區間略微包含零。第二，新增股的 Ret60 平均比配對股高 13.1 個百分點，因為漲幅最大的新增股（例如 2021 年的航運股）找不到同樣強勢的配對。只看配對良好的子樣本，HOLD 差異降為 1.83 個百分點，且不顯著。
+
+\subsection{敏感度分析}\label{s:sens}
+\begin{table}[H]\centering\footnotesize\caption{敏感度分析（\%）}\label{t:sens}\input{t_sens}
+\note{每列只改變一個設定。「排除影響最大事件」為刪除後使平均值變動最大者：S1 為 2024Q1，S2 為 2026-12。重疊指同一股票在 $[A-10,L]$ 內也出現在其他指數的審核公告。}\end{table}
+\begin{figure}[H]\centering\includegraphics[width=0.86\textwidth]{F5_sensitivity.pdf}\caption{敏感度分析的淨報酬與 95\% 區間}\label{f:sens}\end{figure}
+
+表 \ref{t:sens} 完整列出所有設定，沒有任何一種設定的區間下界大於零。最值得注意的是重疊事件：排除同期也被其他指數換股的股票後，S1 的平均毛報酬由 2.52\% 降為 0.02\%，淨報酬為 $-0.81\%$。這可能表示報酬來自多檔基金同時買賣，也可能只是樣本變小所致，本文無法區分。
+
+S2 的出場日需要特別說明。編製規則與成交量都顯示，00919 的被動買賣在 $A+7$ 收盤結束，正好是表中的 $L-1$。改用這個出場日，S2 的平均毛報酬由 $-0.10\%$ 變為 2.32\%，淨報酬由 $-0.94\%$ 變為 1.47\%，95\% 區間為 $-5.18\%$ 至 8.12\%。若以此為準，S2 依毛報酬的標準會由「沒有證據支持」改為「有跡象但不可交易」，但區間仍包含零，不可交易的結論不變。
+
+本文仍以 $A+8$ 作為主結果，因為這個問題是看到結果後才發現的，事後更改主設定會破壞事先固定規則的意義。讀者應同時參考兩種結果。
+
+\subsection{容量}
+\begin{table}[H]\centering\small\caption{資金容量}\label{t:cap}\input{t_cap}
+\note{資金上限、平均投入與累積淨損益的單位為萬元。帳戶報酬為每次事件淨損益除以資金上限。單檔部位不超過 20 日平均成交金額的 1\%。}\end{table}
+資金上限為 1 億元時，S1 平均只能投入 39\%；提高到 10 億元，平均投入約 1.02 億元，只占 10\%。受流動性限制，加大資金後大部分仍會閒置。
+
+\subsection{次要策略}
+\begin{table}[H]\centering\small\caption{次要策略（\%）}\label{t:second}\input{t_second}
+\note{$^{*}$ 理論值，不可執行：未確認券源，也未計入借券費。刪除股反轉為 $L+1$ 開盤買進、$L+10$ 收盤賣出。}\end{table}
+放空刪除股與買進刪除股等待反轉，都沒有獲利證據。00919 刪除股在換股後平均續跌，反轉策略的五次事件全數虧損。
+
+\subsection{壓力指標迴歸}
+以預估買盤相對日成交金額的倍數衡量壓力：
+\begin{equation}
+\mathrm{Pressure}_i=\frac{AUM_A\times\hat w_i}{ADV20_{i,A}},
+\end{equation}
+並估計
+\begin{equation}
+CAR_i^{HOLD}=\alpha+\beta\ln(\mathrm{Pressure}_i)+\gamma\,\mathrm{Ret60}_i+\delta\,\mathrm{Short}_i+\varepsilon_i.
+\end{equation}
+\begin{table}[H]\centering\small\caption{HOLD 累積異常報酬的迴歸}\label{t:reg}\input{t_reg}
+\note{樣本為 125 檔次新增股，依公告日分為 41 群，$R^2=0.098$。Short 在 00919 時為 1。wild cluster bootstrap 限制虛無假設，重抽 9,999 次（Cameron et al., 2008）。}\end{table}
+壓力係數為正，方向符合預期，但不顯著。Ret60 在一般分群標準誤下顯著，改用 wild cluster bootstrap 後則不顯著。因此沒有證據顯示壓力較大的股票漲得較多。
+
+\section{研究限制}
+\begin{enumerate}[itemsep=1pt,topsep=2pt]
+\item 00919 八日調倉只有 6 次事件，任何結論都只是初步證據。
+\item 0050 與 00919 的執行方式、選股邏輯和股票規模都不同，兩者的差異不能解釋為公告時間的因果效果。
+\item 安慰劑配對不完美，0050 新增股事前的漲幅明顯高於配對股。
+\item 重疊事件只涵蓋臺灣指數公司的公告，未包含其他指數商。
+\item 大盤避險以加權指數近似，未計台指期基差與保證金；加權指數也受台積電影響很大。
+\item 日資料無法衡量開盤與收盤競價的真實衝擊，滑價為假設值。
+\item 公告只有日期而沒有時間。進場規則不受影響，但公告跳空與 PRE 的界線可能有誤差。
+\item 壓力指標的權重為近似值：0050 以上市市值前 50 名代替成分股總和，00919 假設各股等權，實際上是以股利率加權。
+\item 00919 的最後買賣日可能應為 $A+7$，而非本文設定的 $A+8$，見第 \ref{s:sens} 節。
+\item 編製規則取自現行版本，未逐一比對樣本期間的歷次修訂。
+\end{enumerate}
+
+\section{結論}
+本文以事先固定的規則檢驗 ETF 換股的價格壓力。0050 新增股在公告後的表現優於配對股，顯示可能存在價格壓力；但策略報酬的不確定性太大，獲利集中在少數事件，且排除重疊事件後幾乎消失，因此不可交易。00919 的八日調倉策略在事先設定的出場日下，扣除成本前就沒有獲利，H2 與 H3 都未獲支持；若提早一天出場，平均報酬轉為正值，但仍不顯著。
+
+研究也提醒兩件事。第一，公告前的大漲不等於搶先交易，可能只是選股規則的結果，未與相似股票比較就下結論會高估指數效果。第二，樣本應以事件而非股票計算，否則會高估統計證據的強度。
+
+後續研究可從三方面著手：以盤中資料衡量收盤競價的真實衝擊、完整蒐集各指數商的換股以分離重疊需求，以及持續累積 00919 的樣本外事件。
+
+\section*{參考文獻}
+\begingroup\setlength{\parindent}{0pt}\setstretch{1.15}\everypar{\hangindent=2em}
+富時羅素（2025）。富時臺灣證券交易所臺灣指數系列基本規則 v5.1。
+
+臺灣指數公司。臺灣指數公司特選臺灣上市上櫃精選高息指數編製規則 V1.2.0。
+
+紀嘉瑜（2007）。台灣50指數成分股變動之價量效果。國立政治大學國際經營與貿易學系碩士論文。
+
+邱怡禎（2022）。臺灣50指數成分股調整之股價效應。淡江大學財務金融學系碩士在職專班碩士論文。https://doi.org/10.6846/TKU.2022.00027
+
+陳興穎（2023）。台股 ETF 成分股調整績效研究：以市值 100 億以上為例。國立政治大學國際經營與貿易學系碩士論文。
+
+Cameron, A. C., Gelbach, J. B., \& Miller, D. L. (2008). Bootstrap-based improvements for inference with clustered errors. \textit{Review of Economics and Statistics}, 90(3), 414--427.
+
+Greenwood, R., \& Sammon, M. (2022). The disappearing index effect. NBER Working Paper No. 30748.
+
+Harris, L., \& Gurel, E. (1986). Price and volume effects associated with changes in the S\&P 500 list. \textit{Journal of Finance}, 41(4), 815--829.
+
+Hung, C.-W., \& Shiu, C.-Y. (2016). Trader activities, ownership, and stock price reactions to MSCI standard index changes: Evidence from Taiwan. \textit{Journal of Multinational Financial Management}, 36, 49--63.
+
+Petajisto, A. (2011). The index premium and its hidden cost for index funds. \textit{Journal of Empirical Finance}, 18(2), 271--288.
+
+Shleifer, A. (1986). Do demand curves for stocks slope down? \textit{Journal of Finance}, 41(3), 579--590.
+\par\endgroup
+\end{document}

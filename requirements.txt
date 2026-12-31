@@ -1,0 +1,8 @@
+pandas
+numpy
+statsmodels
+matplotlib
+seaborn
+pyarrow
+pytest
+requests
