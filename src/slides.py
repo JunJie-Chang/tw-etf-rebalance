@@ -49,14 +49,12 @@ def s_placebo():
 
 def s_sens():
     s = pd.read_csv(TAB / "T10_sensitivity.csv")
-    fig, axes = plt.subplots(1, 2, figsize=(12.1, 4.75), sharey=True)
-    for ax, g, t in zip(axes, ("0050", "00919八日"), ("S1：0050", "S2：00919 八日調倉")):
-        d = s[s.組別 == g].rename(columns={"淨報酬": "值"}).reset_index(drop=True)
-        forest(ax, d)
-        ax.set_yticks(range(len(d)), d.面向 + "：" + d.設定, fontsize=12.5)
-        ax.set_title(t, fontsize=14)
-        ax.set_xlabel("平均淨報酬與 95% 區間", fontsize=13)
-        ax.tick_params(axis="x", labelsize=12)
+    d = s[s.組別 == "0050"].rename(columns={"淨報酬": "值"}).reset_index(drop=True)
+    fig, ax = plt.subplots(figsize=(9.4, 4.75))
+    forest(ax, d)
+    ax.set_yticks(range(len(d)), d.面向 + "：" + d.設定, fontsize=12.5)
+    ax.set_xlabel("平均淨報酬與 95% 區間", fontsize=13)
+    ax.tick_params(axis="x", labelsize=12)
     save(fig, "S4_sens")
 
 

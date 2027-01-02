@@ -58,7 +58,7 @@
 評估標準 & 平均淨報酬的 95\% 信賴區間下界大於零，且滑價提高到 0.25\% 時仍獲利\\\bottomrule
 \end{tabular}
 \vspace{2mm}
-\fignote{$ADV_{20}$ 為公告日前 20 日平均成交金額。規則與標準均在計算報酬以前確定，沒有以資料調整參數，故未切分樣本內外；分期結果見附錄二。}
+\fignote{$ADV_{20}$ 為公告日前 20 日平均成交金額。規則與標準均在計算報酬以前確定，沒有以資料調整參數，故未切分樣本內外；分期結果見附錄三。}
 \end{frame}
 
 \begin{frame}{執行範例：2024 年第三季，藥華藥（6446）}
@@ -114,17 +114,19 @@ Sharpe ratio & 0.19\\
 \includegraphics[width=\linewidth]{S3_placebo.pdf}
 \fignote{圖 4　新增股與配對股的報酬差。每檔新增股配對 3 檔市值、成交額與前 60 日漲幅相近，且沒有換股的股票。「配對良好」為事後補充的分析。}
 \column{.43\textwidth}\s
-\begin{itemize}\setlength{\itemsep}{2.5mm}
-\item \textbf{公告後}：新增股比配對股多漲 3.05 個百分點，達到顯著；改用可交易區間後不顯著。
+\begin{itemize}\setlength{\itemsep}{1.8mm}
+\item \textbf{公告後}：新增股比配對股多漲 3.05 個百分點，達到顯著；可交易區間則不顯著。
 \item \textbf{公告前}：新增股上漲 5.84\%，配對股也上漲 7.30\%，沒有搶先買進的證據。
-\item \textbf{重疊事件}：排除同期也被其他指數換股的股票後，平均毛報酬由 2.52\% 降為 0.02\%。
+\item \textbf{買完後}：新增股 20 日內平均下跌 2.30\%，方向符合價格反轉，但與配對股的差距（\m 1.28 個百分點）不顯著。
+\item \textbf{重疊事件}：排除同期也被其他指數換股者，毛報酬由 2.52\% 降為 0.02\%。
 \item \textbf{集中度}：獲利最多的三次事件合計約 5,200 萬元，其餘 32 次合計虧損。
 \end{itemize}
 \end{columns}
 \end{frame}
 
 \begin{frame}{策略評估與後續改進}
-\s\centering\renewcommand{\arraystretch}{1.15}
+\vspace{1mm}\s\textbf{結論：0050 換股有獲利跡象，但證據不足，目前不可交易。}\par\vspace{2mm}
+\centering\renewcommand{\arraystretch}{1.05}
 \begin{tabular}{@{}p{62mm}p{44mm}l@{}}
 \toprule
 \textbf{條件} & \textbf{目前結果} & \textbf{判定}\\\midrule
@@ -133,22 +135,44 @@ Sharpe ratio & 0.19\\
 排除重疊事件後仍獲利（補充檢驗） & \m 0.81\% & 未通過\\
 1 億元額度的平均使用率（容量） & 39\% & 偏低\\\bottomrule
 \end{tabular}
-\par\vspace{4mm}\raggedright
+\par\vspace{2.5mm}\raggedright
+\textbf{延伸測試}：準備期較短的 00919 平均淨報酬 \m 0.94\%，僅 6 次事件，尚無證據支持（附錄二）。
+\par\vspace{2.5mm}
 \textbf{後續工作}
-\begin{itemize}\setlength{\itemsep}{1mm}
-\item 以目前的平均值與波動，約需 134 次事件才能達到顯著。0050 每年約 3 次，單靠等待不可行。
+\begin{itemize}\setlength{\itemsep}{0.5mm}
+\item 依目前平均與波動，約需 270 次事件才有八成機會達到顯著。0050 每年約 3 次，無法只靠等待。
 \item 擴大到機制相同的其他指數，優先加入 0056，並沿用同一套規則。
 \item 取得盤中資料，以實際的收盤競價成交量估計滑價，取代固定假設。
 \end{itemize}
 \end{frame}
 
 \appendix
-\begin{frame}{附錄一：參數敏感度}
-\centering\includegraphics[width=.93\linewidth]{S4_sens.pdf}
-\fignote{圖 5　每列只改變一個設定，其餘維持主設定。兩個策略在所有設定下，95\% 信賴區間都包含零。}
+\begin{frame}{附錄一：0050 參數敏感度}
+\centering\includegraphics[width=.72\linewidth]{S4_sens.pdf}
+\fignote{圖 5　每列只改變一個設定，其餘維持主設定。所有設定的 95\% 信賴區間都包含零。影響最大的事件為 2024 年第一季（\m 25.5\%）。}
 \end{frame}
 
-\begin{frame}{附錄二：分期結果}
+\begin{frame}{附錄二：延伸測試，相同規則用於 00919}
+\s\raggedright
+\textbf{測試目的}：檢查市場準備時間較短時，是否留下較多利潤。0050 從公告到生效約兩週，基金集中在最後一天買進；00919 公告當日收盤後生效，分 8 個交易日調整。
+\par\vspace{3mm}\centering
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & 0050 & 00919（$A+8$ 出場） & 00919（$A+7$ 出場）\\\midrule
+事件數／交易數 & 35／54 & 6／71 & 6／71\\
+平均毛報酬 & 2.52\% & \m 0.10\% & 2.32\%\\
+平均淨報酬 & 1.68\% & \m 0.94\% & 1.47\%\\
+95\% 信賴區間 & [\m 1.53\%, 4.94\%] & [\m 6.20\%, 4.26\%] & [\m 5.18\%, 8.12\%]\\
+事件勝率 & 60\% & 50\% & 50\%\\\bottomrule
+\end{tabular}
+\par\vspace{4mm}\raggedright
+\begin{itemize}\setlength{\itemsep}{1.5mm}
+\item 樣本只有 6 次，不足以下結論，也不能據此比較兩檔 ETF。
+\item 原設定為 $A+8$ 出場。回測後查閱編製規則並比對成交量，發現基金的買賣應在 $A+7$ 結束，因此兩種結果並列，主設定不變。
+\end{itemize}
+\end{frame}
+
+\begin{frame}{附錄三：0050 分期結果}
 \s\centering
 \begin{tabular}{@{}lccc@{}}
 \toprule
@@ -166,24 +190,6 @@ Sharpe ratio & 0.14 & 0.23 & 0.19\\
 \begin{itemize}\setlength{\itemsep}{1.5mm}
 \item 兩段平均接近，但都不顯著。後期投入金額較大，波動與回撤也隨之提高。
 \item 這是穩定性檢查。樣本外證據須來自 2027 年以後的事件或其他指數。
-\end{itemize}
-\end{frame}
-
-\begin{frame}{附錄三：相同規則用於 00919}
-\s\centering
-\begin{tabular}{@{}lccc@{}}
-\toprule
- & 0050 & 00919（$A+8$ 出場） & 00919（$A+7$ 出場）\\\midrule
-事件數／交易數 & 35／54 & 6／71 & 6／71\\
-平均毛報酬 & 2.52\% & \m 0.10\% & 2.32\%\\
-平均淨報酬 & 1.68\% & \m 0.94\% & 1.47\%\\
-95\% 信賴區間 & [\m 1.53\%, 4.94\%] & [\m 6.20\%, 4.26\%] & [\m 5.18\%, 8.12\%]\\
-事件勝率 & 60\% & 50\% & 50\%\\\bottomrule
-\end{tabular}
-\par\vspace{4mm}\raggedright
-\begin{itemize}\setlength{\itemsep}{1.5mm}
-\item 00919 公告當日收盤後生效，並分 8 個交易日調整。樣本只有 6 次，不足以下結論。
-\item 原設定為 $A+8$ 出場。回測後查閱編製規則並比對成交量，發現基金的買賣應在 $A+7$ 結束，因此兩種結果並列，主設定不變。
 \end{itemize}
 \end{frame}
 
